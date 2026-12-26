@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LIFELINE Sensor</string>
+    <string name="sim_banner_text">SIMULATION MODE — Sends test incident telemetry to LIFELINE Dispatch website only. Does NOT contact 112.</string>
+    <string name="header_title">LIFELINE</string>
+    <string name="header_subtitle">Crash Detection Terminal</string>
+    <string name="default_endpoint_url">http://192.168.29.4:5173</string>
+    <string name="default_display_name">Rohan K. (Phone)</string>
+</resources>

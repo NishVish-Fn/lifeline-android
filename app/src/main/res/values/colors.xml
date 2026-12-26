@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy_dark">#162E51</color>
+    <color name="navy_primary">#1A4480</color>
+    <color name="navy_tint">#E8EFF7</color>
+    <color name="canvas_slate">#DCE2E9</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="surface_muted">#F3F5F7</color>
+    <color name="border_gray">#B9C2CC</color>
+    <color name="ink_primary">#1B1B1B</color>
+    <color name="ink_secondary">#565C65</color>
+
+    <color name="sim_banner_bg">#F6E7A8</color>
+    <color name="sim_banner_border">#D6A622</color>
+    <color name="sim_banner_ink">#4F3A00</color>
+
+    <color name="status_danger">#B50909</color>
+    <color name="status_danger_bg">#FDF1F1</color>
+    <color name="status_danger_border">#D54309</color>
+
+    <color name="status_amber">#7A4B00</color>
+    <color name="status_amber_bg">#FAF3D1</color>
+    <color name="status_amber_border">#E5A000</color>
+
+    <color name="status_safe">#006832</color>
+    <color name="status_safe_bg">#ECF3EC</color>
+    <color name="status_safe_border">#2E8540</color>
+
+    <color name="terminal_bg">#0F1926</color>
+    <color name="terminal_fg">#E6EDF5</color>
+</resources>
