@@ -4,10 +4,6 @@ Native Kotlin Android application with a clean USWDS-inspired UI that monitors 5
 
 > **SIMULATION ONLY**: Transmits test telemetry only to your configured LIFELINE Dispatch website. Never contacts 112 or any real emergency service.
 
-## Direct APK Download (In Repo File Explorer)
-- **File Explorer:** [`apk/app-debug.apk`](https://github.com/NishVish-Fn/lifeline-android/blob/master/apk/app-debug.apk)
-- **Direct Download:** [`Download app-debug.apk`](https://github.com/NishVish-Fn/lifeline-android/raw/master/apk/app-debug.apk)
-
 ## Prerequisites to Build, Debug & Modify
 - **JDK 17** (`JAVA_HOME` pointing to JDK 17)
 - **Android SDK** with `compileSdk = 35`, `minSdk = 26`, `targetSdk = 35`, and Platform-Tools (`adb`)
